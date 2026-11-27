@@ -1,4 +1,4 @@
-# ProjectS2M - Application de supervision
+# Project - Application de supervision
 
 Application web Laravel + Inertia + React permettant de consulter un tableau de bord, un inventaire de machines, des alertes techniques et des informations collaborateurs. Le projet centralise principalement des donnees issues de GLPI et Wazuh, puis les affiche dans une interface web avec des exports Excel.
 
